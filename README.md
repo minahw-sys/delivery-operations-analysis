@@ -1,5 +1,3 @@
-# delivery-operations-analysis
-
 # Delivery Operations Analysis
 
 ## Overview
